@@ -1,0 +1,184 @@
+/* Arabizi demo: one plain document window on a calm cool ground, the
+   candidate panel floating over it. Sizes are macOS points; the GIF is
+   rendered at 2x. */
+
+.az .ss-stage {
+  overflow: hidden;
+  background: linear-gradient(170deg, #e7edf5 0%, #d6e0ec 100%);
+  --az-accent: #006dfe;
+  --az-ar: 'Geeza Pro', 'Noto Naskh Arabic', serif;
+}
+
+.az .az-screen {
+  position: absolute;
+  inset: 0;
+}
+
+/* Inset evenly left and right, off the bottom */
+.az .az-win {
+  position: absolute;
+  left: 56px;
+  top: 28px;
+  width: 368px;
+  height: 360px;
+  box-shadow: var(--ss-shadow-hero);
+}
+
+.az .az-body {
+  background: #fff;
+}
+
+.az .az-doc {
+  padding: 18px 28px 0;
+  font-family: var(--az-ar);
+  font-size: 30px;
+  line-height: 44px;
+  color: #1d1d1f;
+  white-space: pre-wrap;
+  text-align: start;
+}
+
+.az .az-text[data-all] {
+  background: #b3d7ff;
+}
+
+.az .az-marked {
+  text-decoration: underline;
+  text-decoration-color: var(--az-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 7px;
+}
+
+.az .az-caret {
+  display: inline-block;
+  width: 2px;
+  height: 34px;
+  margin-inline-start: 1px;
+  vertical-align: -8px;
+  border-radius: 1px;
+  background: var(--az-accent);
+  animation: az-blink 1.06s steps(1, end) 0.5s infinite;
+}
+
+.az .az-caret[data-hidden] {
+  visibility: hidden;
+}
+
+@keyframes az-blink {
+  50% { opacity: 0; }
+}
+
+/* CandidatePanel.swift: popover material, 10pt radius, a hairline border */
+.az .az-panel {
+  position: absolute;
+  z-index: 5;
+  border-radius: 10px;
+  background: #e8e8e8;
+  box-shadow:
+    0 0 0 0.5px rgba(0, 0, 0, 0.16),
+    0 10px 28px rgba(15, 23, 42, 0.18),
+    0 2px 6px rgba(15, 23, 42, 0.1);
+  opacity: 0;
+  transition: opacity 0.14s ease;
+  pointer-events: none;
+}
+
+.az .az-panel[data-open] {
+  opacity: 1;
+  transition-duration: 0.1s;
+}
+
+.az .az-head {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 6px 10px 5px;
+}
+
+.az .az-raw {
+  flex: 1;
+  font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.85);
+}
+
+.az .az-hint {
+  flex: none;
+  font-size: 10.5px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.34);
+}
+
+.az .az-rule {
+  height: 1px;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.az .az-rows {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px 4px 5px;
+}
+
+/* The selection moves instantly, as the real panel rebuilds its rows */
+.az .az-hl {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  right: 4px;
+  border-radius: 6px;
+  background: var(--az-accent);
+}
+
+.az .az-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 29px;
+  padding: 0 10px;
+  color: rgba(0, 0, 0, 0.85);
+}
+
+.az .az-ar {
+  font-family: var(--az-ar);
+  font-size: 18px;
+  line-height: 22px;
+}
+
+.az .az-row--latin {
+  justify-content: space-between;
+  height: 26px;
+  padding: 0 8px;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.az .az-latin {
+  font-size: 13px;
+  line-height: 16px;
+}
+
+.az .az-tag {
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 14px;
+  color: rgba(0, 0, 0, 0.3);
+}
+
+.az .az-row[data-sel] {
+  color: #fff;
+}
+
+.az .az-row[data-sel] .az-tag {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* The keycaps sit over the page's empty foot, clear of the panel */
+.az .ss-keys[data-at='bottom-left'] {
+  left: 72px;
+  bottom: 24px;
+}

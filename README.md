@@ -17,9 +17,12 @@ Type Arabic using Latin letters and numbers, anywhere on your Mac.
 
 Arabizi is a native macOS input method with an inline Arabic preview and a suggestion list. Press **Space** to accept the top suggestion, or choose another with the arrow keys. Everything runs on your Mac. No account, API key, or internet connection is needed after installation.
 
-![Real Arabizi keyboard in TextEdit: live Arabic suggestions, Space to accept, and arrow keys to select an alternative.](assets/demo.gif)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/demo.png">
+  <img src="assets/demo.gif" alt="Animated illustration of the Arabizi keyboard: typing mar7aba, 7abibi and fikritak shows Arabic suggestions, Space accepts each one, and the down arrow picks حلوة for 7ilwa.">
+</picture>
 
-Recorded in TextEdit on macOS. Type `mar7aba` or `7abibi`, press Space to accept, or use ↓ to choose another spelling.
+An illustrated demo, not a screen recording. Type `mar7aba`, `7abibi` and `fikritak`, pressing Space to accept each. For `7ilwa`, press ↓ to choose حلوة instead of the top suggestion. The suggestions shown are the keyboard's real output for each spelling. The demo's source is in [demo/](demo/README.md).
 
 ## Install on your Mac
 
