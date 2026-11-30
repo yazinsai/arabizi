@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="210" viewBox="0 0 240 210" role="img" aria-labelledby="title desc">
+<title id="title">Arabizi's little keyboard companion</title><desc id="desc">A smiling mint-green keycap with cat ears, tiny paws, and the Arabic letter ayn.</desc>
+<ellipse cx="120" cy="184" rx="65" ry="10" fill="#163f36" opacity=".09"/>
+<g stroke="#22483f" stroke-width="4" stroke-linejoin="round">
+<path d="M59 83 55 29Q55 20 64 26L95 49M147 49 177 26Q186 20 184 30L181 84" fill="#a8ddc9"/>
+<path d="m64 44 3 29 17-15m70 0 17 15 4-29" fill="#efb8ac" stroke="none"/>
+<rect x="45" y="49" width="150" height="124" rx="38" fill="#7abfa5"/>
+<rect x="45" y="43" width="150" height="118" rx="36" fill="#c2e8d6"/>
+<path d="M49 119q-24-4-25 12t24 17m144-29q24-4 25 12t-24 17" fill="#c2e8d6"/>
+<path d="m82 171-6 12q-1 7 12 7h10m44-19 6 12q1 7-12 7h-10" fill="#c2e8d6"/>
+</g>
+<ellipse cx="76" cy="103" rx="10" ry="6" fill="#edb5a7"/>
+<ellipse cx="164" cy="103" rx="10" ry="6" fill="#edb5a7"/>
+<ellipse cx="82" cy="91" rx="4" ry="6" fill="#22483f"/>
+<ellipse cx="158" cy="91" rx="4" ry="6" fill="#22483f"/>
+<path d="M111 107q9 10 18 0" fill="none" stroke="#22483f" stroke-width="3" stroke-linecap="round"/>
+<text x="120" y="143" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#22483f">ع</text>
+<g fill="#e6b665"><path d="m209 45 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/><path d="m27 66 2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/></g>
+</svg>

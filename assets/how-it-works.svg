@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="610" viewBox="0 0 1120 610" role="img" aria-labelledby="title desc">
+<title id="title">Type mar7aba. Get مرحبا.</title>
+<desc id="desc">Illustration of the Arabizi Mac input method. Type mar7aba, choose between Arabic suggestions, then press Space to insert مرحبا followed by a space. Arrow keys choose alternatives; clicking an option also inserts a space.</desc>
+<defs><filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#25483e" flood-opacity=".08"/></filter></defs>
+<rect width="1120" height="610" rx="28" fill="#f8f6ef"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" fill="#23483e">
+<text x="54" y="58" font-size="13" font-weight="700" letter-spacing="2">ARABIZI FOR MAC</text>
+<text x="54" y="112" font-size="38" font-weight="700">Your letters. Your Arabic.</text>
+<text x="54" y="145" font-size="17" fill="#667970">Type the way you speak. Pick the spelling you mean.</text>
+<rect x="54" y="185" width="460" height="322" rx="18" fill="#fff" stroke="#dfE6df" filter="url(#shadow)"/>
+<path d="M72 185h424q18 0 18 18v24H54v-24q0-18 18-18" fill="#eef2ec"/>
+<circle cx="77" cy="207" r="5" fill="#df9d92"/><circle cx="94" cy="207" r="5" fill="#e7c981"/><circle cx="111" cy="207" r="5" fill="#98bea0"/>
+<text x="284" y="212" text-anchor="middle" font-size="12" fill="#748179">Example text field</text>
+<text x="82" y="259" font-size="11" font-weight="700" letter-spacing="1.6" fill="#7b8980">YOU TYPE</text>
+<text x="82" y="301" font-family="Menlo, Consolas, monospace" font-size="31">mar7aba</text>
+<path d="M224 274v33" stroke="#5c9b80" stroke-width="2"/>
+<rect x="80" y="325" width="405" height="151" rx="13" fill="#fbfcfa" stroke="#dce6dd"/>
+<text x="99" y="351" font-size="11" fill="#77867c">Suggestions</text>
+<rect x="91" y="363" width="383" height="44" rx="8" fill="#d7eee0"/>
+<text x="447" y="394" text-anchor="end" font-family="Arial, sans-serif" font-size="30">مرحبا</text>
+<text x="106" y="389" font-size="11" fill="#4d7762">TOP SUGGESTION</text>
+<text x="447" y="448" text-anchor="end" font-family="Arial, sans-serif" font-size="28" fill="#75887d">مرحبة</text>
+<text x="106" y="444" font-size="12" fill="#75887d">↓ choose another</text>
+<path d="M540 348h38m-10-9 10 9-10 9" stroke="#7d9f8c" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="606" y="185" width="460" height="322" rx="18" fill="#fff" stroke="#dfe6df" filter="url(#shadow)"/>
+<path d="M624 185h424q18 0 18 18v24H606v-24q0-18 18-18" fill="#eef2ec"/>
+<circle cx="629" cy="207" r="5" fill="#df9d92"/><circle cx="646" cy="207" r="5" fill="#e7c981"/><circle cx="663" cy="207" r="5" fill="#98bea0"/>
+<text x="836" y="212" text-anchor="middle" font-size="12" fill="#748179">Example text field</text>
+<text x="634" y="259" font-size="11" font-weight="700" letter-spacing="1.6" fill="#7b8980">PRESS SPACE</text>
+<text x="995" y="333" text-anchor="end" font-family="Arial, sans-serif" font-size="57">مرحبا</text>
+<rect x="838" y="338" width="22" height="3" rx="1.5" fill="#a7ccb4"/>
+<path d="M832 287v55" stroke="#5c9b80" stroke-width="2"/>
+<text x="1024" y="378" text-anchor="end" font-size="13" fill="#768a7b">Arabic inserted, with a space. Keep typing.</text>
+<rect x="634" y="417" width="154" height="43" rx="9" fill="#edf4eb" stroke="#cfdcce"/>
+<text x="711" y="444" text-anchor="middle" font-size="15" font-weight="600">space</text>
+<text x="805" y="443" font-size="13" fill="#6a7d70">accept the top choice</text>
+<g font-size="14" fill="#657c6c"><text x="54" y="554">↑ ↓ or Tab to browse</text><circle cx="274" cy="549" r="2"/><text x="297" y="554">Click to choose + space</text><circle cx="533" cy="549" r="2"/><text x="556" y="554">Works offline</text></g>
+<rect x="904" y="532" width="162" height="31" rx="15.5" fill="#e9eee4"/>
+<text x="985" y="552" text-anchor="middle" font-size="11" fill="#718369">Product illustration</text>
+</g></svg>
